@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "timestamp": 1795864330167,
+  "timestamp": 1795864412123,
   "appVersion": "6.9.99 (2026.10.23)",
   "source": "manual",
   "device": "app-android",
@@ -264,14 +264,19 @@
       "b": "2f08bef4418392f3daf945d65f375fe1bec9661b"
     },
     "characters.json": {
-      "h": "g:eb46adb98344d5c8d32f2fadea953b8be08c9ce3",
+      "h": "g:de6e59c7314c44cd3a7c581a091be00295da889a",
       "gz": false,
-      "b": "eb46adb98344d5c8d32f2fadea953b8be08c9ce3"
+      "b": "de6e59c7314c44cd3a7c581a091be00295da889a"
     },
     "stickers.json": {
       "h": "g:e42f34a3466cd2fae73ac60c8b63e937a5b6ed02",
       "gz": false,
       "b": "e42f34a3466cd2fae73ac60c8b63e937a5b6ed02"
+    },
+    "_localStorage.json": {
+      "h": "g:b324a4b8f54a94acc40aba50bc55b7b71764d2dc",
+      "gz": false,
+      "b": "b324a4b8f54a94acc40aba50bc55b7b71764d2dc"
     },
     "kaomojis.json": {
       "h": "g:7a25b9b4eec660e16f309f9cdb66803fa15943a1",
@@ -283,10 +288,10 @@
       "gz": false,
       "b": "97c88ecf2d13391afaf5f0bb0271b9bea19030a4"
     },
-    "_localStorage.json": {
-      "h": "g:801ffc9b1c3c383ae0edbb78538f8f1f4e058f82",
+    "userState.json": {
+      "h": "g:ae2549f93c4b8bc4b1bc51aacaacd8204c17b61a",
       "gz": false,
-      "b": "801ffc9b1c3c383ae0edbb78538f8f1f4e058f82"
+      "b": "ae2549f93c4b8bc4b1bc51aacaacd8204c17b61a"
     },
     "userPosts.json": {
       "h": "g:6f9ecfc13c6f56ec0ab79a6c207edcb9bf22d1c5",
@@ -332,11 +337,6 @@
       "h": "g:9230f6e2daabf74663b50c5c73f7e20c77beaa4b",
       "gz": false,
       "b": "9230f6e2daabf74663b50c5c73f7e20c77beaa4b"
-    },
-    "userState.json": {
-      "h": "g:ae2549f93c4b8bc4b1bc51aacaacd8204c17b61a",
-      "gz": false,
-      "b": "ae2549f93c4b8bc4b1bc51aacaacd8204c17b61a"
     },
     "messages_chunk_7.json": {
       "h": "g:35f9c1f4268c39ba9e7a08b84bcbce53fcc573b1",
@@ -1083,6 +1083,11 @@
       "gz": false,
       "b": "c55616e12cb066aab40c6a1db66fd48a118b85fa"
     },
+    "characterLifeState.json": {
+      "h": "g:0daa0a0e402c040b36496d45de7b018b47542f21",
+      "gz": false,
+      "b": "0daa0a0e402c040b36496d45de7b018b47542f21"
+    },
     "chikanPhoneSkins.json": {
       "h": "g:68353d7b8055dffc5e344d3ed8b64e413e49b521",
       "gz": false,
@@ -1332,11 +1337,6 @@
       "h": "g:ed1e734407b09e363787375f7662ae6ce934fb3f",
       "gz": false,
       "b": "ed1e734407b09e363787375f7662ae6ce934fb3f"
-    },
-    "characterLifeState.json": {
-      "h": "g:0daa0a0e402c040b36496d45de7b018b47542f21",
-      "gz": false,
-      "b": "0daa0a0e402c040b36496d45de7b018b47542f21"
     },
     "globalSettings.json": {
       "h": "g:94d3660a81dfe474dc78e9d332d194fad491b255",
